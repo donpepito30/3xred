@@ -1,0 +1,8 @@
+{
+  "name": "Remix: REDEX",
+  "description": "El mejor Grid de modelos web de cobertura global.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
